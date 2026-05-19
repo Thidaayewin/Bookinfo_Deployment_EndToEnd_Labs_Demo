@@ -11,3 +11,6 @@
 - [06 Setup HPA Auto Scaling and Monitoring - Alert](./06%20Setup%20HPA%20Auto%20Scaling%20and%20Monitoring%20-%20Alert.md)
 - [07 Custom Domain](./07%20Custom%20Domain.md)
 - [08 Advanced Operation - Setup Vault to store Secrets - GitOps](./08%20Advanced%20Operation%20-%20Setup%20Vault%20to%20store%20Secrets%20-%20GitOps.md)
+
+
+This lab references Udemy instructor Hoang Guruu.
